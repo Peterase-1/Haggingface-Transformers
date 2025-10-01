@@ -6,6 +6,8 @@ from pathlib import Path
 import black
 
 
+import utils.transport
+import utils.session
 def blackify(filename, check_only=False):
     # Read the content of the file
     with open(filename, "r", encoding="utf-8") as f:
